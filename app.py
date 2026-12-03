@@ -237,7 +237,17 @@ with tab2:
     ax_p1.set_xlabel("Date")
     ax_p1.legend()
     ax_p1.grid(True, linestyle="--", alpha=0.5)
-  st.pyplot(fig_p2)
+ st.pyplot(fig_p1)
+
+    # Chart 2 & Table: Individual Asset Breakdown & Allocation
+    col_left, col_right = st.columns([1, 1])
+
+    with col_left:
+      st.subheader("Portfolio Allocation")
+      fig_p2, ax_p2 = plt.subplots(figsize=(6, 4))
+      ax_p2.pie(weights, labels=tickers_list, autopct="%1.1f%%", startangle=90)
+      ax_p2.axis("equal")
+      st.pyplot(fig_p2)
 
     with col_right:
       st.subheader("Individual Stock Performance")
