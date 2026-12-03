@@ -162,7 +162,7 @@ with tab2:
         "Portfolio Weights (comma-separated)", value="0.25, 0.15, 0.10, 0.20, 0.30"
     )
     start_date = st.sidebar.date_input(
-        "Portfolio Start Date", value=pd.to_datetime("2024-01-01")
+        "Portfolio Start Date", value=pd.to_datetime("2026-12-03")
     )
     initial_investment = st.sidebar.number_input(
         "Initial Investment ($)", min_value=100, value=10000, step=500
