@@ -237,4 +237,15 @@ with tab2:
     ax_p1.set_xlabel("Date")
     ax_p1.legend()
     ax_p1.grid(True, linestyle="--", alpha=0.5)
-    st.pyplot(fig_
+  st.pyplot(fig_p2)
+
+    with col_right:
+      st.subheader("Individual Stock Performance")
+      indiv_total_ret = (port_prices.iloc[-1] / port_prices.iloc[0] - 1) * 100
+      indiv_ann_vol = port_daily_returns.std() * np.sqrt(252) * 100
+      summary_df = pd.DataFrame({
+          "Weight (%)": (weights * 100).round(1),
+          "Total Return (%)": indiv_total_ret.round(2),
+          "Annualized Vol (%)": indiv_ann_vol.round(2),
+      })
+      st.dataframe(summary_df, use_container_width=True)
