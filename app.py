@@ -156,10 +156,10 @@ with tab2:
     st.sidebar.markdown("---")
     st.sidebar.header("Part 2: Portfolio Settings")
     tickers_input = st.sidebar.text_input(
-        "Portfolio Tickers (comma-separated)", value="BAC, AAPL, MSFT, JPM"
+        "Portfolio Tickers (comma-separated)", value="AMZN, BAC, MO, GOOG, AAPL"
     )
     weights_input = st.sidebar.text_input(
-        "Portfolio Weights (comma-separated)", value="0.25, 0.25, 0.25, 0.25"
+        "Portfolio Weights (comma-separated)", value="0.25, 0.15, 0.10, 0.20, 0.30"
     )
     start_date = st.sidebar.date_input(
         "Portfolio Start Date", value=pd.to_datetime("2024-01-01")
